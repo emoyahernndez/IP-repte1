@@ -1,4 +1,4 @@
-# repte1
+# IP-repte1
 
 Calculadora en JavaScript.
 
